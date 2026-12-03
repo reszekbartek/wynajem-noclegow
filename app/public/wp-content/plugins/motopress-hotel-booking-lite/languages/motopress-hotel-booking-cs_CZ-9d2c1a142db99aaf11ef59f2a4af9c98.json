@@ -1,0 +1,69 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/guide\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "cs_CZ",
+                "plural-forms": "nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;"
+            },
+            "Accommodation": [
+                "Ubytov\u00e1n\u00ed"
+            ],
+            "Booking Rules": [
+                "Pravidla pro rezervaci"
+            ],
+            "Seasons": [
+                "Sez\u00f3ny"
+            ],
+            "Rates": [
+                "\u010c\u00e1stky"
+            ],
+            "Period": [
+                ""
+            ],
+            "Quick Start Guide": [
+                ""
+            ],
+            "Get familiar with the main interface and key features of the calendar.": [
+                ""
+            ],
+            "Select a period to display. Use the arrows to navigate and the refresh button to update data.": [
+                ""
+            ],
+            "View Options": [
+                ""
+            ],
+            "Display bookings in the Calendar or List view. Use filters to show all accommodations or specific ones.": [
+                ""
+            ],
+            "Timeline": [
+                ""
+            ],
+            "The timeline shows the selected period and can be scrolled to view additional dates.": [
+                ""
+            ],
+            "Create seasons to set prices or booking rules for specific periods.": [
+                ""
+            ],
+            "View your accommodations, prices, bookings, and booking rules.": [
+                ""
+            ],
+            "Working Area": [
+                ""
+            ],
+            "View your bookings and blocked availability. Choose a date range to create a new booking or block.": [
+                ""
+            ],
+            "Use rates to set prices for seasons or individual days.": [
+                ""
+            ],
+            "Set rules for specific periods or individual days, such as allowed check-in days and min or max length of stay.": [
+                ""
+            ]
+        }
+    }
+}

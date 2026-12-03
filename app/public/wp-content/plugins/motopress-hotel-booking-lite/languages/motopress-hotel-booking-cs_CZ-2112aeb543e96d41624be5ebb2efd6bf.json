@@ -1,0 +1,27 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/js\/blocks\/group-availability-calendar\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "cs_CZ",
+                "plural-forms": "nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;"
+            },
+            "Settings": [
+                "Nastaven\u00ed"
+            ],
+            "Multi-Property Availability Calendar": [
+                ""
+            ],
+            "Accommodation types to display": [
+                ""
+            ],
+            "Start date": [
+                "Datum za\u010d\u00e1tku"
+            ]
+        }
+    }
+}

@@ -1,0 +1,303 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/blocks.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "vi_VN",
+                "plural-forms": "nplurals=1; plural=0;"
+            },
+            "Accommodation Type": [
+                "Lo\u1ea1i ch\u1ed7 \u1edf"
+            ],
+            "Date": [
+                "Ng\u00e0y"
+            ],
+            "Adults": [
+                "Ng\u01b0\u1eddi l\u1edbn"
+            ],
+            "Children": [
+                "Tr\u1ebb em"
+            ],
+            "Price": [
+                "Gi\u00e1"
+            ],
+            "Settings": [
+                "C\u00e0i \u0111\u1eb7t th\u00f4ng tin c\u00e1 nh\u00e2n"
+            ],
+            "Title": [
+                "T\u1ef1a \u0111\u1ec1"
+            ],
+            "Booking Confirmation": [
+                ""
+            ],
+            "Availability Calendar": [
+                ""
+            ],
+            "Display per-night prices in the availability calendar.": [
+                ""
+            ],
+            "Truncate per-night prices in the availability calendar.": [
+                ""
+            ],
+            "Display the currency sign in the availability calendar.": [
+                ""
+            ],
+            "Availability Search Form": [
+                ""
+            ],
+            "The number of adults presetted in the search form.": [
+                ""
+            ],
+            "The number of children presetted in the search form.": [
+                ""
+            ],
+            "Custom attributes for advanced search.": [
+                ""
+            ],
+            "Comma-separated slugs of attributes.": [
+                ""
+            ],
+            "How many months to show.": [
+                ""
+            ],
+            "Set the number of columns or the number of rows and columns separated by comma. Example: \"3\" or \"2,3\"": [
+                ""
+            ],
+            "Display availability calendar of the current accommodation type or by ID.": [
+                ""
+            ],
+            "Availability Search Results": [
+                "K\u1ebft qu\u1ea3 T\u00ecm ki\u1ebfm T\u00ednh kh\u1ea3 d\u1ee5ng"
+            ],
+            "Display listing of accommodation types that meet the search criteria.": [
+                ""
+            ],
+            "Whether to display title of the accommodation type.": [
+                ""
+            ],
+            "Whether to display featured image of the accommodation type.": [
+                ""
+            ],
+            "Whether to display gallery of the accommodation type.": [
+                ""
+            ],
+            "Whether to display excerpt (short description) of the accommodation type.": [
+                ""
+            ],
+            "Whether to display details of the accommodation type.": [
+                ""
+            ],
+            "Whether to display price of the accommodation type.": [
+                ""
+            ],
+            "Whether to display \"View Details\" button with the link to accommodation type.": [
+                ""
+            ],
+            "Custom field name. Required if \"orderby\" is one of the \"meta_value\", \"meta_value_num\" or \"meta_value_*\".": [
+                ""
+            ],
+            "Whether to display Book button.": [
+                ""
+            ],
+            "Accommodation Types Listing": [
+                ""
+            ],
+            "Count per page": [
+                ""
+            ],
+            "integer, -1 to display all, default: \"Blog pages show at most\"": [
+                ""
+            ],
+            "IDs of categories that will be shown.": [
+                ""
+            ],
+            "Comma-separated IDs.": [
+                ""
+            ],
+            "IDs of tags that will be shown.": [
+                ""
+            ],
+            "IDs of accommodations that will be shown.": [
+                ""
+            ],
+            "Logical relationship between each taxonomy when there is more than one.": [
+                ""
+            ],
+            "Services Listing": [
+                ""
+            ],
+            "IDs": [
+                ""
+            ],
+            "IDs of services that will be shown. ": [
+                ""
+            ],
+            "Single Accommodation Type": [
+                ""
+            ],
+            "Checkout Form": [
+                ""
+            ],
+            "Display checkout form.": [
+                ""
+            ],
+            "Booking Form": [
+                "M\u1eabu Booking"
+            ],
+            "Accommodation Rates List": [
+                ""
+            ],
+            "ID of accommodation type.": [
+                ""
+            ],
+            "Display booking and payment details.": [
+                ""
+            ],
+            "Check-in Date": [
+                ""
+            ],
+            "Check-out Date": [
+                "Tr\u1ea3 ph\u00f2ng"
+            ],
+            "Categories": [
+                "Danh m\u1ee5c"
+            ],
+            "Tags": [
+                "C\u00e1c th\u1ebb"
+            ],
+            "Details": [
+                "Chi ti\u1ebft"
+            ],
+            "Featured Image": [
+                "\u1ea2nh \u0111\u1ea1i di\u1ec7n"
+            ],
+            "Excerpt (short description)": [
+                ""
+            ],
+            "Book Button": [
+                ""
+            ],
+            "Preset date. Formatted as %s": [
+                "Ng\u00e0y \u0111\u1eb7t tr\u01b0\u1edbc. \u0110\u01b0\u1ee3c \u0111\u1ecbnh d\u1ea1ng l\u00e0 %s"
+            ],
+            "Select an accommodation type. Leave blank to use current.": [
+                ""
+            ],
+            "ID of an accommodation type. Leave blank to use current.": [
+                ""
+            ],
+            "Gallery": [
+                "H\u00ecnh \u1ea3nh"
+            ],
+            "View Button": [
+                ""
+            ],
+            "Order": [
+                "\u0110\u1eb7t h\u00e0ng"
+            ],
+            "Order By": [
+                "\u0110\u1eb7t b\u1edfi"
+            ],
+            "No order": [
+                ""
+            ],
+            "Post ID": [
+                "ID b\u00e0i"
+            ],
+            "Post author": [
+                ""
+            ],
+            "Post title": [
+                ""
+            ],
+            "Post name (post slug)": [
+                ""
+            ],
+            "Post date": [
+                ""
+            ],
+            "Last modified date": [
+                ""
+            ],
+            "Parent ID": [
+                ""
+            ],
+            "Random order": [
+                ""
+            ],
+            "Number of comments": [
+                ""
+            ],
+            "Relevance": [
+                ""
+            ],
+            "Page order": [
+                ""
+            ],
+            "Meta value": [
+                ""
+            ],
+            "Numeric meta value": [
+                ""
+            ],
+            "Ascending (1, 2, 3)": [
+                ""
+            ],
+            "Descending (3, 2, 1)": [
+                ""
+            ],
+            "Meta Name": [
+                ""
+            ],
+            "Meta Type": [
+                ""
+            ],
+            "Specified type of the custom field. Can be used in conjunction with \"orderby\" = \"meta_value\".": [
+                ""
+            ],
+            "Any": [
+                ""
+            ],
+            "Numeric": [
+                ""
+            ],
+            "Binary": [
+                ""
+            ],
+            "String": [
+                ""
+            ],
+            "Time": [
+                "Th\u1eddi gian"
+            ],
+            "Date and time": [
+                ""
+            ],
+            "Decimal number": [
+                ""
+            ],
+            "Signed number": [
+                ""
+            ],
+            "Unsigned number": [
+                ""
+            ],
+            "Query Settings": [
+                ""
+            ],
+            "Relation": [
+                ""
+            ],
+            "Values: integer, -1 to display all, default: \"Blog pages show at most\"": [
+                ""
+            ],
+            "Select an accommodation type.": [
+                ""
+            ]
+        }
+    }
+}

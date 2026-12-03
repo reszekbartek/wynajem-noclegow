@@ -1,0 +1,491 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/calendar\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "da_DK",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Accommodation Type": [
+                "Indkvarterings Type"
+            ],
+            "Accommodation": [
+                "Indkvartering"
+            ],
+            "Restriction": [
+                "Begr\u00e6nsninger"
+            ],
+            "Not check-in rule marks the date as unavailable for check-in.": [
+                ""
+            ],
+            "Not check-out rule marks the date as unavailable for check-out.": [
+                ""
+            ],
+            "Not stay-in rule displays the date as blocked. This date is unavailable for check-in and check-out on the next date.": [
+                ""
+            ],
+            "Comment": [
+                "Kommentar"
+            ],
+            "All": [
+                "Alle"
+            ],
+            "Delete": [
+                "Slet"
+            ],
+            "Not check-in": [
+                "Ikke check-in"
+            ],
+            "Not check-out": [
+                "Ikke check-ud"
+            ],
+            "Not stay-in": [
+                "Ikke opholdt sig"
+            ],
+            "Email": [
+                "E-mail"
+            ],
+            "Create Booking": [
+                "Opret Booking"
+            ],
+            "Adults:": [
+                "Voksne:"
+            ],
+            "Children:": [
+                "B\u00f8rn:"
+            ],
+            "Accommodations": [
+                "Indkvarteringsmuligheder"
+            ],
+            "Move up": [
+                ""
+            ],
+            "Move down": [
+                ""
+            ],
+            "Move to top": [
+                ""
+            ],
+            "Move to bottom": [
+                ""
+            ],
+            "Select all": [
+                "V\u00e6lg alle"
+            ],
+            "Unselect all": [
+                "Frav\u00e6lg alle"
+            ],
+            "Edit": [
+                "Rediger"
+            ],
+            "Nights": [
+                "N\u00e6tter"
+            ],
+            "Remove": [
+                "Fjern"
+            ],
+            "Price per extra adult": [
+                ""
+            ],
+            "Price per extra child": [
+                ""
+            ],
+            "Status": [
+                "Status"
+            ],
+            "Price": [
+                "Pris"
+            ],
+            "Paid: %s": [
+                "Betalt: %s"
+            ],
+            "Awaiting charge": [
+                ""
+            ],
+            "+%s txn fee": [
+                ""
+            ],
+            "Add New Season Price": [
+                "Tilf\u00f8j Ny S\u00e6son Pris"
+            ],
+            "Days": [
+                "Dage"
+            ],
+            "Repeat": [
+                ""
+            ],
+            "Booking Rules": [
+                "Booking Regler"
+            ],
+            "Block Accommodations": [
+                ""
+            ],
+            "Check-in days": [
+                "Ankomstdatoer"
+            ],
+            "Seasons": [
+                "S\u00e6soner"
+            ],
+            "Check-out days": [
+                "Afrejsedatoer"
+            ],
+            "Minimum stay": [
+                "Minimum ophold"
+            ],
+            "Maximum stay": [
+                "Maksimalt ophold"
+            ],
+            "Minimum advance reservation": [
+                "Minimum forudreservation"
+            ],
+            "Maximum advance reservation": [
+                "Maksimal forudreservation"
+            ],
+            "Booking buffer": [
+                "Booking buffer"
+            ],
+            "Calendar": [
+                "Kalender"
+            ],
+            "First Name": [
+                "Fornavn"
+            ],
+            "Last Name": [
+                "Efternavn"
+            ],
+            "Phone": [
+                "Telefon"
+            ],
+            "Address": [
+                "Adresse"
+            ],
+            "State \/ County": [
+                "Stat\/Land"
+            ],
+            "Country": [
+                "Land"
+            ],
+            "City": [
+                "By"
+            ],
+            "Postcode": [
+                "Postnummer"
+            ],
+            "Cancel": [
+                "Annuller"
+            ],
+            "Title": [
+                "Titel"
+            ],
+            "Accommodation Types": [
+                "Indkvarterings m\u00e5der"
+            ],
+            "Description": [
+                "Beskrivelse"
+            ],
+            "Summary": [
+                ""
+            ],
+            "Source": [
+                ""
+            ],
+            "Customer Note": [
+                "Kunde-note"
+            ],
+            "Coupon": [
+                "Rabatkupon"
+            ],
+            "Notes": [
+                "Noter"
+            ],
+            "An error has occurred": [
+                "Der er opst\u00e5et en fejl"
+            ],
+            "Booked": [
+                "Booket"
+            ],
+            "Pending": [
+                "Afventer"
+            ],
+            "External": [
+                "Ekstern"
+            ],
+            "Blocked": [
+                "Blokeret"
+            ],
+            "Booking status\u0004Confirmed": [
+                "Bekr\u00e6ftet"
+            ],
+            "Check-in": [
+                "Tjek ind"
+            ],
+            "Check-out": [
+                "Tjek ud"
+            ],
+            "Blocked because the linked accommodation is booked": [
+                ""
+            ],
+            "Booking status\u0004Pending User Confirmation": [
+                "Afventende Bruger Bekr\u00e6ftelse"
+            ],
+            "Booking status\u0004Pending Payment": [
+                "Afventer betaling"
+            ],
+            "Booking status\u0004Pending Admin": [
+                "Afventer Administrator"
+            ],
+            "Booking status\u0004Abandoned": [
+                "Forladt"
+            ],
+            "Booking status\u0004Cancelled": [
+                "Annulleret"
+            ],
+            "No payments found": [
+                "Ingen betalinger fundet"
+            ],
+            "Season": [
+                "S\u00e6son"
+            ],
+            "Rates": [
+                "Pris"
+            ],
+            "Add New Rate": [
+                "Tilf\u00f8j Ny Pris"
+            ],
+            "Base Adults Occupancy": [
+                ""
+            ],
+            "Base Children Occupancy": [
+                ""
+            ],
+            "Applied for days": [
+                "Anvendt i dage"
+            ],
+            "Annual repeats begin on the Start date of the season, for one year from the current date.": [
+                ""
+            ],
+            "Repeat until date": [
+                ""
+            ],
+            "Add New Season": [
+                "Tilf\u00f8j Ny S\u00e6son"
+            ],
+            "Edit Season": [
+                "Rediger S\u00e6son"
+            ],
+            "Apply": [
+                "Anvend"
+            ],
+            "Today": [
+                "I dag"
+            ],
+            "This week": [
+                "Denne uge"
+            ],
+            "This month": [
+                "Denne m\u00e5ned"
+            ],
+            "This quarter": [
+                "Dette kvartal"
+            ],
+            "This year": [
+                "Dette \u00e5r"
+            ],
+            "Book": [
+                "Bestil"
+            ],
+            "x %d guest": [
+                "x %d g\u00e6st",
+                "x %d g\u00e6ster"
+            ],
+            "x %d time": [
+                "%d gang",
+                "%d gange"
+            ],
+            "Accommodation Type:": [
+                "Indkvarterings Type:"
+            ],
+            "Rate:": [
+                "Pris:"
+            ],
+            "Services:": [
+                "Tjenester:"
+            ],
+            "Guest:": [
+                "G\u00e6st:"
+            ],
+            "Total Paid": [
+                "Betalt I Alt"
+            ],
+            "To Pay": [
+                "At Betale"
+            ],
+            "Add Payment Manually": [
+                "Tilf\u00f8j Betaling Manuelt"
+            ],
+            "No bookings found.": [
+                "Ingen bookinger fundet."
+            ],
+            "Base price": [
+                "Grundpris"
+            ],
+            "Save": [
+                "Gem"
+            ],
+            "Nothing found.": [
+                "Intet fundet."
+            ],
+            "Season is a period used to set different property prices.": [
+                ""
+            ],
+            "Block": [
+                ""
+            ],
+            "Daily price": [
+                ""
+            ],
+            "Select an action": [
+                ""
+            ],
+            "Daily": [
+                ""
+            ],
+            "Rule #%1$d": [
+                ""
+            ],
+            "Min. stay": [
+                ""
+            ],
+            "Max. stay": [
+                ""
+            ],
+            "Min. adv. res.": [
+                ""
+            ],
+            "Max. adv. res.": [
+                ""
+            ],
+            "Allow": [
+                ""
+            ],
+            "Disallow": [
+                ""
+            ],
+            "Max. advance reservation": [
+                ""
+            ],
+            "Min. advance reservation": [
+                ""
+            ],
+            "Reload": [
+                ""
+            ],
+            "Please select at least one accommodation type.": [
+                ""
+            ],
+            "It looks like you haven`t created any accommodation types yet.": [
+                ""
+            ],
+            "Create your first accommodation type.": [
+                ""
+            ],
+            "Next 7 days": [
+                ""
+            ],
+            "Next 14 days": [
+                ""
+            ],
+            "Next 30 days": [
+                ""
+            ],
+            "Previous": [
+                ""
+            ],
+            "Next": [
+                ""
+            ],
+            "Filter items\u2026": [
+                ""
+            ],
+            "Compact Calendar": [
+                ""
+            ],
+            "List": [
+                ""
+            ],
+            "<a>Upgrade to Premium<\/a> to enable this feature.": [
+                ""
+            ],
+            "Booking #%1$d": [
+                ""
+            ],
+            "Unable to load rate.": [
+                ""
+            ],
+            "Retry": [
+                ""
+            ],
+            "Loading\u2026": [
+                ""
+            ],
+            "Total Price": [
+                ""
+            ],
+            "You haven\u2019t created any seasons yet. Season is a period used to set different property prices.": [
+                ""
+            ],
+            "Repeat annually": [
+                ""
+            ],
+            "Repeat annually, until %1$s": [
+                ""
+            ],
+            "Priority": [
+                ""
+            ],
+            "First": [
+                ""
+            ],
+            "Last": [
+                ""
+            ],
+            "From\/Till": [
+                ""
+            ],
+            "Edit Block": [
+                ""
+            ],
+            "Select\u2026": [
+                ""
+            ],
+            "Update %1$s rate for %2$s": [
+                ""
+            ],
+            "Edit Season Price": [
+                ""
+            ],
+            "Unable to load rates.": [
+                ""
+            ],
+            "Quick booking rules": [
+                ""
+            ],
+            "Check-in today": [
+                ""
+            ],
+            "Check-out today": [
+                ""
+            ],
+            "Unable to load bookings.": [
+                ""
+            ],
+            "In-House": [
+                ""
+            ]
+        }
+    }
+}

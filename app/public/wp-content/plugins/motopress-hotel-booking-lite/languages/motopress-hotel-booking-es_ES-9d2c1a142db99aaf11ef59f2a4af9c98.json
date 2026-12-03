@@ -1,0 +1,69 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/guide\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Accommodation": [
+                "Alojamiento"
+            ],
+            "Booking Rules": [
+                "Reglas de reserva"
+            ],
+            "Seasons": [
+                "Temporadas"
+            ],
+            "Rates": [
+                "Tarifas"
+            ],
+            "Period": [
+                "Periodo"
+            ],
+            "Quick Start Guide": [
+                "Gu\u00eda de inicio r\u00e1pido"
+            ],
+            "Get familiar with the main interface and key features of the calendar.": [
+                "Familiar\u00edcese con la interfaz principal y las funciones clave del calendario."
+            ],
+            "Select a period to display. Use the arrows to navigate and the refresh button to update data.": [
+                "Seleccione el periodo que desea mostrar. Utilice las flechas para navegar y el bot\u00f3n de actualizaci\u00f3n para actualizar los datos."
+            ],
+            "View Options": [
+                "Opciones de visualizaci\u00f3n"
+            ],
+            "Display bookings in the Calendar or List view. Use filters to show all accommodations or specific ones.": [
+                "Muestre las reservas en la vista de calendario o de lista. Utilice los filtros para mostrar todos los alojamientos o solo algunos."
+            ],
+            "Timeline": [
+                "L\u00ednea de tiempo"
+            ],
+            "The timeline shows the selected period and can be scrolled to view additional dates.": [
+                "La l\u00ednea de tiempo muestra el periodo seleccionado y puede desplazarse para ver fechas adicionales."
+            ],
+            "Create seasons to set prices or booking rules for specific periods.": [
+                "Cree temporadas para establecer precios o reglas de reserva para periodos concretos."
+            ],
+            "View your accommodations, prices, bookings, and booking rules.": [
+                "Consulte sus alojamientos, precios, reservas y reglas de reserva."
+            ],
+            "Working Area": [
+                "\u00c1rea de trabajo"
+            ],
+            "View your bookings and blocked availability. Choose a date range to create a new booking or block.": [
+                "Consulte sus reservas y los bloqueos de disponibilidad. Elija un intervalo de fechas para crear una nueva reserva o un bloqueo."
+            ],
+            "Use rates to set prices for seasons or individual days.": [
+                "Utilice las tarifas para establecer precios por temporada o por d\u00eda."
+            ],
+            "Set rules for specific periods or individual days, such as allowed check-in days and min or max length of stay.": [
+                "Establezca reglas para periodos concretos o d\u00edas individuales, como los d\u00edas de llegada permitidos y la duraci\u00f3n m\u00ednima o m\u00e1xima de la estancia."
+            ]
+        }
+    }
+}

@@ -1,0 +1,303 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/blocks\/blocks.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "es_MX",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Accommodation Type": [
+                "Tipo de Alojamiento"
+            ],
+            "Date": [
+                "Fecha"
+            ],
+            "Adults": [
+                "Adultos"
+            ],
+            "Children": [
+                "Ni\u00f1os"
+            ],
+            "Price": [
+                "Precio"
+            ],
+            "Settings": [
+                "Ajustes"
+            ],
+            "Title": [
+                "T\u00edtulo"
+            ],
+            "Booking Confirmation": [
+                "Confirmaci\u00f3n de reservacion"
+            ],
+            "Availability Calendar": [
+                "Calendario de Disponibilidad"
+            ],
+            "Display per-night prices in the availability calendar.": [
+                "Mostrar los precios por noche en el calendario de disponibilidad."
+            ],
+            "Truncate per-night prices in the availability calendar.": [
+                "Truncar los precios por noche en el calendario de disponibilidad."
+            ],
+            "Display the currency sign in the availability calendar.": [
+                "Mostrar el signo de moneda en el calendario de disponibilidad."
+            ],
+            "Availability Search Form": [
+                "Formulario de b\u00fasqueda de disponibilidad"
+            ],
+            "The number of adults presetted in the search form.": [
+                "El n\u00famero de adultoss preestablecido en el formulario de b\u00fasqueda."
+            ],
+            "The number of children presetted in the search form.": [
+                "El n\u00famero de Ni\u00f1os adicionales preestablecido en el formulario de b\u00fasqueda."
+            ],
+            "Custom attributes for advanced search.": [
+                "Atributos personalizados para la b\u00fasqueda avanzada."
+            ],
+            "Comma-separated slugs of attributes.": [
+                "Slugs separados por comas de atributos."
+            ],
+            "How many months to show.": [
+                "Cu\u00e1ntos meses mostrar."
+            ],
+            "Set the number of columns or the number of rows and columns separated by comma. Example: \"3\" or \"2,3\"": [
+                "Establece el n\u00famero de columnas o el n\u00famero de filas y columnas separadas por comas. Ejemplo: \"3\" o \"2,3\""
+            ],
+            "Display availability calendar of the current accommodation type or by ID.": [
+                "Mostrar calendario de disponibilidad del tipo de alojamiento actual o por ID."
+            ],
+            "Availability Search Results": [
+                "Resultados de b\u00fasqueda de disponibilidad"
+            ],
+            "Display listing of accommodation types that meet the search criteria.": [
+                "Mostrar listado de tipos de alojamiento que cumplen con los criterios de b\u00fasqueda."
+            ],
+            "Whether to display title of the accommodation type.": [
+                "Mostrar o no el t\u00edtulo del tipo de alojamiento."
+            ],
+            "Whether to display featured image of the accommodation type.": [
+                "Mostrar o no la imagen destacada del tipo de alojamiento."
+            ],
+            "Whether to display gallery of the accommodation type.": [
+                "Mostrar o no la galer\u00eda del tipo de alojamiento."
+            ],
+            "Whether to display excerpt (short description) of the accommodation type.": [
+                "Si desea mostrar o no, un extracto (breve descripci\u00f3n) del tipo de alojamiento."
+            ],
+            "Whether to display details of the accommodation type.": [
+                "Si desea mostrar o no detalles del tipo de alojamiento."
+            ],
+            "Whether to display price of the accommodation type.": [
+                "Si desea mostrar o no el precio del tipo de alojamiento."
+            ],
+            "Whether to display \"View Details\" button with the link to accommodation type.": [
+                "Mostrar o no el bot\u00f3n \"Ver detalles\" con el enlace al tipo de alojamiento."
+            ],
+            "Custom field name. Required if \"orderby\" is one of the \"meta_value\", \"meta_value_num\" or \"meta_value_*\".": [
+                "Nombre del campo personalizado. Requerido si \"orderby\" es uno de los \"meta_value\", \"meta_value_num\" o \"meta_value_*\"."
+            ],
+            "Whether to display Book button.": [
+                "Ya sea para mostrar el bot\u00f3n de reserva."
+            ],
+            "Accommodation Types Listing": [
+                "Listado de tipos de alojamiento"
+            ],
+            "Count per page": [
+                "Conteo por p\u00e1gina"
+            ],
+            "integer, -1 to display all, default: \"Blog pages show at most\"": [
+                "entero, -1 para mostrar todo, predeterminado: \"Las p\u00e1ginas del blog se muestran como m\u00e1ximo\""
+            ],
+            "IDs of categories that will be shown.": [
+                "IDs de categor\u00edas que se mostrar\u00e1n."
+            ],
+            "Comma-separated IDs.": [
+                "IDs Separados por comas."
+            ],
+            "IDs of tags that will be shown.": [
+                "IDs de etiquetas que se mostrar\u00e1n."
+            ],
+            "IDs of accommodations that will be shown.": [
+                "IDs de alojamientos que se mostrar\u00e1n."
+            ],
+            "Logical relationship between each taxonomy when there is more than one.": [
+                "Relaci\u00f3n l\u00f3gica entre cada taxonom\u00eda cuando hay m\u00e1s de uno."
+            ],
+            "Services Listing": [
+                "Listado de servicios"
+            ],
+            "IDs": [
+                ""
+            ],
+            "IDs of services that will be shown. ": [
+                "ID de servicios que se mostrar\u00e1n. "
+            ],
+            "Single Accommodation Type": [
+                "Tipo de alojamiento individual"
+            ],
+            "Checkout Form": [
+                "Formulario de pago"
+            ],
+            "Display checkout form.": [
+                "Mostrar formulario de pago."
+            ],
+            "Booking Form": [
+                "Formulario de reserva"
+            ],
+            "Accommodation Rates List": [
+                "Tarifas de alojamiento"
+            ],
+            "ID of accommodation type.": [
+                "ID del tipo de alojamiento."
+            ],
+            "Display booking and payment details.": [
+                "Muestra los detalles de la reserva y el pago."
+            ],
+            "Check-in Date": [
+                "Fecha de llegada"
+            ],
+            "Check-out Date": [
+                "Fecha de Check-out"
+            ],
+            "Categories": [
+                "Categor\u00edas"
+            ],
+            "Tags": [
+                "Etiquetas"
+            ],
+            "Details": [
+                "Detalles"
+            ],
+            "Featured Image": [
+                "Foto principal"
+            ],
+            "Excerpt (short description)": [
+                "Extracto (breve descripci\u00f3n)"
+            ],
+            "Book Button": [
+                "Bot\u00f3n de libro"
+            ],
+            "Preset date. Formatted as %s": [
+                "Fecha preestablecida. Formateado como %s"
+            ],
+            "Select an accommodation type. Leave blank to use current.": [
+                "Seleccione un tipo de alojamiento. D\u00e9jelo en blanco para utilizar el actual."
+            ],
+            "ID of an accommodation type. Leave blank to use current.": [
+                "ID de un tipo de alojamiento. D\u00e9jelo en blanco para utilizar el actual."
+            ],
+            "Gallery": [
+                "Galer\u00eda"
+            ],
+            "View Button": [
+                "Bot\u00f3n Ver"
+            ],
+            "Order": [
+                "Pedido"
+            ],
+            "Order By": [
+                "Ordenar por"
+            ],
+            "No order": [
+                "Sin orden"
+            ],
+            "Post ID": [
+                "ID del mensaje"
+            ],
+            "Post author": [
+                "Autor de la publicaci\u00f3n"
+            ],
+            "Post title": [
+                "T\u00edtulo de la entrada"
+            ],
+            "Post name (post slug)": [
+                "Nombre de la publicaci\u00f3n (publicaci\u00f3n slug)"
+            ],
+            "Post date": [
+                "Fecha de publicaci\u00f3n"
+            ],
+            "Last modified date": [
+                "Fecha de \u00faltima modificaci\u00f3n"
+            ],
+            "Parent ID": [
+                "Identificaci\u00f3n de los padres"
+            ],
+            "Random order": [
+                "Orden aleatorio"
+            ],
+            "Number of comments": [
+                "Numero de comentarios"
+            ],
+            "Relevance": [
+                "Relevancia"
+            ],
+            "Page order": [
+                "Orden de las p\u00e1ginas"
+            ],
+            "Meta value": [
+                "Meta valor"
+            ],
+            "Numeric meta value": [
+                "Meta valor num\u00e9rico"
+            ],
+            "Ascending (1, 2, 3)": [
+                "Ascendente (1, 2, 3)"
+            ],
+            "Descending (3, 2, 1)": [
+                "Descendente (3, 2, 1)"
+            ],
+            "Meta Name": [
+                "Meta nombre"
+            ],
+            "Meta Type": [
+                "Tipo de meta"
+            ],
+            "Specified type of the custom field. Can be used in conjunction with \"orderby\" = \"meta_value\".": [
+                "Tipo especificado de campo personalizado. Se puede utilizar junto con \"orderby\" = \"meta_value\"."
+            ],
+            "Any": [
+                "Alguna"
+            ],
+            "Numeric": [
+                "Num\u00e9rico"
+            ],
+            "Binary": [
+                "Binario"
+            ],
+            "String": [
+                "Cuerda"
+            ],
+            "Time": [
+                "Hora"
+            ],
+            "Date and time": [
+                "Fecha y hora"
+            ],
+            "Decimal number": [
+                "N\u00famero decimal"
+            ],
+            "Signed number": [
+                "Numero firmado"
+            ],
+            "Unsigned number": [
+                "N\u00famero sin firmar"
+            ],
+            "Query Settings": [
+                "Configuraci\u00f3n de la consulta"
+            ],
+            "Relation": [
+                "Relaci\u00f3n"
+            ],
+            "Values: integer, -1 to display all, default: \"Blog pages show at most\"": [
+                "Valores: entero, -1 para mostrar todo, predeterminado: \"Las p\u00e1ginas del blog se muestran como m\u00e1ximo\""
+            ],
+            "Select an accommodation type.": [
+                "Seleccione un tipo de alojamiento."
+            ]
+        }
+    }
+}

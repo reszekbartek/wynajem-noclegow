@@ -1,0 +1,489 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/calendar\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "ca_ES",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Accommodation Type": [
+                ""
+            ],
+            "Accommodation": [
+                "Allotjament"
+            ],
+            "Restriction": [
+                ""
+            ],
+            "Not check-in rule marks the date as unavailable for check-in.": [
+                ""
+            ],
+            "Not check-out rule marks the date as unavailable for check-out.": [
+                ""
+            ],
+            "Not stay-in rule displays the date as blocked. This date is unavailable for check-in and check-out on the next date.": [
+                ""
+            ],
+            "Comment": [
+                ""
+            ],
+            "All": [
+                "Tot"
+            ],
+            "Delete": [
+                "Suprimir"
+            ],
+            "Not check-in": [
+                ""
+            ],
+            "Not check-out": [
+                "No fer check-out"
+            ],
+            "Not stay-in": [
+                ""
+            ],
+            "Email": [
+                ""
+            ],
+            "Create Booking": [
+                ""
+            ],
+            "Adults:": [
+                ""
+            ],
+            "Children:": [
+                ""
+            ],
+            "Accommodations": [
+                "Allotjaments"
+            ],
+            "Move up": [
+                ""
+            ],
+            "Move down": [
+                ""
+            ],
+            "Move to top": [
+                ""
+            ],
+            "Move to bottom": [
+                ""
+            ],
+            "Select all": [
+                ""
+            ],
+            "Unselect all": [
+                ""
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Nights": [
+                "Nits"
+            ],
+            "Remove": [
+                ""
+            ],
+            "Price per extra adult": [
+                ""
+            ],
+            "Price per extra child": [
+                ""
+            ],
+            "Status": [
+                "Estat"
+            ],
+            "Price": [
+                ""
+            ],
+            "Paid: %s": [
+                "Pagat: %s"
+            ],
+            "Awaiting charge": [
+                ""
+            ],
+            "+%s txn fee": [
+                ""
+            ],
+            "Add New Season Price": [
+                ""
+            ],
+            "Days": [
+                "Dies"
+            ],
+            "Repeat": [
+                ""
+            ],
+            "Booking Rules": [
+                ""
+            ],
+            "Block Accommodations": [
+                ""
+            ],
+            "Check-in days": [
+                ""
+            ],
+            "Seasons": [
+                ""
+            ],
+            "Check-out days": [
+                "Dies per fer Check-out"
+            ],
+            "Minimum stay": [
+                ""
+            ],
+            "Maximum stay": [
+                "Estada m\u00e1xima"
+            ],
+            "Minimum advance reservation": [
+                "Reserva m\u00ednima anticipada"
+            ],
+            "Maximum advance reservation": [
+                "M\u00e0xima reserva anticipada"
+            ],
+            "Booking buffer": [
+                "Temps de reserva "
+            ],
+            "Calendar": [
+                "Calendari"
+            ],
+            "First Name": [
+                ""
+            ],
+            "Last Name": [
+                ""
+            ],
+            "Phone": [
+                ""
+            ],
+            "Address": [
+                ""
+            ],
+            "State \/ County": [
+                ""
+            ],
+            "Country": [
+                ""
+            ],
+            "City": [
+                ""
+            ],
+            "Postcode": [
+                ""
+            ],
+            "Cancel": [
+                "Cancel\u00b7la"
+            ],
+            "Title": [
+                "T\u00edtol"
+            ],
+            "Accommodation Types": [
+                ""
+            ],
+            "Description": [
+                "Descripci\u00f3"
+            ],
+            "Summary": [
+                ""
+            ],
+            "Source": [
+                ""
+            ],
+            "Customer Note": [
+                ""
+            ],
+            "Coupon": [
+                ""
+            ],
+            "Notes": [
+                ""
+            ],
+            "An error has occurred": [
+                ""
+            ],
+            "Booked": [
+                ""
+            ],
+            "Pending": [
+                ""
+            ],
+            "External": [
+                ""
+            ],
+            "Blocked": [
+                ""
+            ],
+            "Booking status\u0004Confirmed": [
+                ""
+            ],
+            "Check-in": [
+                ""
+            ],
+            "Check-out": [
+                ""
+            ],
+            "Blocked because the linked accommodation is booked": [
+                ""
+            ],
+            "Booking status\u0004Pending User Confirmation": [
+                ""
+            ],
+            "Booking status\u0004Pending Payment": [
+                ""
+            ],
+            "Booking status\u0004Pending Admin": [
+                ""
+            ],
+            "Booking status\u0004Abandoned": [
+                ""
+            ],
+            "Booking status\u0004Cancelled": [
+                ""
+            ],
+            "No payments found": [
+                ""
+            ],
+            "Season": [
+                ""
+            ],
+            "Rates": [
+                ""
+            ],
+            "Add New Rate": [
+                ""
+            ],
+            "Base Adults Occupancy": [
+                ""
+            ],
+            "Base Children Occupancy": [
+                ""
+            ],
+            "Applied for days": [
+                ""
+            ],
+            "Annual repeats begin on the Start date of the season, for one year from the current date.": [
+                ""
+            ],
+            "Repeat until date": [
+                ""
+            ],
+            "Add New Season": [
+                ""
+            ],
+            "Edit Season": [
+                ""
+            ],
+            "Apply": [
+                ""
+            ],
+            "Today": [
+                "Avui"
+            ],
+            "This week": [
+                ""
+            ],
+            "This month": [
+                ""
+            ],
+            "This quarter": [
+                ""
+            ],
+            "This year": [
+                ""
+            ],
+            "Book": [
+                "Reservar"
+            ],
+            "x %d guest": [
+                ""
+            ],
+            "x %d time": [
+                ""
+            ],
+            "Accommodation Type:": [
+                ""
+            ],
+            "Rate:": [
+                ""
+            ],
+            "Services:": [
+                "Serveis:"
+            ],
+            "Guest:": [
+                "Client:"
+            ],
+            "Total Paid": [
+                ""
+            ],
+            "To Pay": [
+                ""
+            ],
+            "Add Payment Manually": [
+                ""
+            ],
+            "No bookings found.": [
+                ""
+            ],
+            "Base price": [
+                ""
+            ],
+            "Save": [
+                "Guardar"
+            ],
+            "Nothing found.": [
+                "No s'ha trobat res."
+            ],
+            "Season is a period used to set different property prices.": [
+                ""
+            ],
+            "Block": [
+                ""
+            ],
+            "Daily price": [
+                ""
+            ],
+            "Select an action": [
+                ""
+            ],
+            "Daily": [
+                ""
+            ],
+            "Rule #%1$d": [
+                ""
+            ],
+            "Min. stay": [
+                ""
+            ],
+            "Max. stay": [
+                ""
+            ],
+            "Min. adv. res.": [
+                ""
+            ],
+            "Max. adv. res.": [
+                ""
+            ],
+            "Allow": [
+                ""
+            ],
+            "Disallow": [
+                ""
+            ],
+            "Max. advance reservation": [
+                ""
+            ],
+            "Min. advance reservation": [
+                ""
+            ],
+            "Reload": [
+                ""
+            ],
+            "Please select at least one accommodation type.": [
+                ""
+            ],
+            "It looks like you haven`t created any accommodation types yet.": [
+                ""
+            ],
+            "Create your first accommodation type.": [
+                ""
+            ],
+            "Next 7 days": [
+                ""
+            ],
+            "Next 14 days": [
+                ""
+            ],
+            "Next 30 days": [
+                ""
+            ],
+            "Previous": [
+                ""
+            ],
+            "Next": [
+                ""
+            ],
+            "Filter items\u2026": [
+                ""
+            ],
+            "Compact Calendar": [
+                ""
+            ],
+            "List": [
+                ""
+            ],
+            "<a>Upgrade to Premium<\/a> to enable this feature.": [
+                ""
+            ],
+            "Booking #%1$d": [
+                ""
+            ],
+            "Unable to load rate.": [
+                ""
+            ],
+            "Retry": [
+                ""
+            ],
+            "Loading\u2026": [
+                ""
+            ],
+            "Total Price": [
+                ""
+            ],
+            "You haven\u2019t created any seasons yet. Season is a period used to set different property prices.": [
+                ""
+            ],
+            "Repeat annually": [
+                ""
+            ],
+            "Repeat annually, until %1$s": [
+                ""
+            ],
+            "Priority": [
+                ""
+            ],
+            "First": [
+                ""
+            ],
+            "Last": [
+                ""
+            ],
+            "From\/Till": [
+                ""
+            ],
+            "Edit Block": [
+                ""
+            ],
+            "Select\u2026": [
+                ""
+            ],
+            "Update %1$s rate for %2$s": [
+                ""
+            ],
+            "Edit Season Price": [
+                ""
+            ],
+            "Unable to load rates.": [
+                ""
+            ],
+            "Quick booking rules": [
+                ""
+            ],
+            "Check-in today": [
+                ""
+            ],
+            "Check-out today": [
+                ""
+            ],
+            "Unable to load bookings.": [
+                ""
+            ],
+            "In-House": [
+                ""
+            ]
+        }
+    }
+}

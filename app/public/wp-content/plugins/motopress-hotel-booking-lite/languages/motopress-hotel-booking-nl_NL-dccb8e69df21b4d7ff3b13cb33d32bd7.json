@@ -1,0 +1,491 @@
+{
+    "translation-revision-date": "2026-11-16 12:48",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/calendar\/index.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "nl_NL",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Accommodation Type": [
+                "Type Kamer"
+            ],
+            "Accommodation": [
+                "Accommodatie"
+            ],
+            "Restriction": [
+                "Beperking"
+            ],
+            "Not check-in rule marks the date as unavailable for check-in.": [
+                "Niet inchecken regel markeert de datum als niet beschikbaar voor inchecken."
+            ],
+            "Not check-out rule marks the date as unavailable for check-out.": [
+                "Niet uitchecken regel markeert de datum als niet beschikbaar voor uitchecken."
+            ],
+            "Not stay-in rule displays the date as blocked. This date is unavailable for check-in and check-out on the next date.": [
+                "De regel Niet verblijven toont de datum als geblokkeerd. Op deze datum kan niet worden ingecheckt en op de volgende datum kan niet worden uitgecheckt."
+            ],
+            "Comment": [
+                "Commentaar"
+            ],
+            "All": [
+                "Alle"
+            ],
+            "Delete": [
+                "Wis"
+            ],
+            "Not check-in": [
+                "Niet inchecken"
+            ],
+            "Not check-out": [
+                "Niet uitchecken"
+            ],
+            "Not stay-in": [
+                "Niet verblijven"
+            ],
+            "Email": [
+                "E-mail"
+            ],
+            "Create Booking": [
+                "Reservering aanmaken"
+            ],
+            "Adults:": [
+                "Volwassenen:"
+            ],
+            "Children:": [
+                "Kinderen:"
+            ],
+            "Accommodations": [
+                "Accommodaties"
+            ],
+            "Move up": [
+                "Omhoog"
+            ],
+            "Move down": [
+                "Ga omlaag"
+            ],
+            "Move to top": [
+                "Verplaats naar boven"
+            ],
+            "Move to bottom": [
+                "Verplaats naar onderen"
+            ],
+            "Select all": [
+                "Selecteer alle"
+            ],
+            "Unselect all": [
+                "Deselecteer alles"
+            ],
+            "Edit": [
+                "Bewerk"
+            ],
+            "Nights": [
+                "Nachten"
+            ],
+            "Remove": [
+                "Verwijderen"
+            ],
+            "Price per extra adult": [
+                "Prijs per extra volwassene"
+            ],
+            "Price per extra child": [
+                "Prijs per extra kind"
+            ],
+            "Status": [
+                "Status"
+            ],
+            "Price": [
+                "Prijs"
+            ],
+            "Paid: %s": [
+                "Betaald: %s"
+            ],
+            "Awaiting charge": [
+                "Wacht op inning"
+            ],
+            "+%s txn fee": [
+                "+%s transactiekosten"
+            ],
+            "Add New Season Price": [
+                "Nieuwe seizoensprijs toevoegen"
+            ],
+            "Days": [
+                "Dagen"
+            ],
+            "Repeat": [
+                "Herhalen"
+            ],
+            "Booking Rules": [
+                "Boekingsregels"
+            ],
+            "Block Accommodations": [
+                "Accommodaties blokkeren"
+            ],
+            "Check-in days": [
+                "Inchecken dagen"
+            ],
+            "Seasons": [
+                "Seizoenen"
+            ],
+            "Check-out days": [
+                "Uitcheck dagen"
+            ],
+            "Minimum stay": [
+                "Minimum verblijf"
+            ],
+            "Maximum stay": [
+                "Maximum verblijf"
+            ],
+            "Minimum advance reservation": [
+                "Minimale reservering vooraf"
+            ],
+            "Maximum advance reservation": [
+                "Maximale reservering vooraf"
+            ],
+            "Booking buffer": [
+                "Boekingsbuffer"
+            ],
+            "Calendar": [
+                "Kalender"
+            ],
+            "First Name": [
+                "Voornaam"
+            ],
+            "Last Name": [
+                "Achternaam"
+            ],
+            "Phone": [
+                "Telefoonnummer"
+            ],
+            "Address": [
+                "Adres"
+            ],
+            "State \/ County": [
+                "Staat\/Provincie"
+            ],
+            "Country": [
+                "Land"
+            ],
+            "City": [
+                "Stad"
+            ],
+            "Postcode": [
+                "Postcode"
+            ],
+            "Cancel": [
+                "Annuleer"
+            ],
+            "Title": [
+                "Titel"
+            ],
+            "Accommodation Types": [
+                "Typen accommodaties"
+            ],
+            "Description": [
+                "Omschrijving"
+            ],
+            "Summary": [
+                "Samenvatting"
+            ],
+            "Source": [
+                "Bron"
+            ],
+            "Customer Note": [
+                "Opmerking van de klant"
+            ],
+            "Coupon": [
+                "Kortingsbon"
+            ],
+            "Notes": [
+                "Opmerkingen"
+            ],
+            "An error has occurred": [
+                "Er heeft zich een fout voorgedaan"
+            ],
+            "Booked": [
+                "Gereserveerd"
+            ],
+            "Pending": [
+                "In afwachting"
+            ],
+            "External": [
+                "Extern"
+            ],
+            "Blocked": [
+                "Geblokkeerd"
+            ],
+            "Booking status\u0004Confirmed": [
+                "Bevestigd"
+            ],
+            "Check-in": [
+                "Inchecken"
+            ],
+            "Check-out": [
+                "Uitchecken"
+            ],
+            "Blocked because the linked accommodation is booked": [
+                "Geblokkeerd omdat de gekoppelde accommodatie is geboekt"
+            ],
+            "Booking status\u0004Pending User Confirmation": [
+                "In afwachting van de bevestiging van een gebruiker"
+            ],
+            "Booking status\u0004Pending Payment": [
+                "Betaling is in afwachting"
+            ],
+            "Booking status\u0004Pending Admin": [
+                "In afwachting van beheerder"
+            ],
+            "Booking status\u0004Abandoned": [
+                "Opgegeven"
+            ],
+            "Booking status\u0004Cancelled": [
+                "Geannuleerd"
+            ],
+            "No payments found": [
+                "Geen betalingen gevonden"
+            ],
+            "Season": [
+                "Seizoen"
+            ],
+            "Rates": [
+                "Tarieven"
+            ],
+            "Add New Rate": [
+                "Nieuw tarief toevoegen"
+            ],
+            "Base Adults Occupancy": [
+                "Basisbezetting volwassenen"
+            ],
+            "Base Children Occupancy": [
+                "Basisbezetting kinderen"
+            ],
+            "Applied for days": [
+                "Geldig voor dagen"
+            ],
+            "Annual repeats begin on the Start date of the season, for one year from the current date.": [
+                "Jaarlijkse herhalingen beginnen op de startdatum van het seizoen en lopen \u00e9\u00e9n jaar vanaf de huidige datum."
+            ],
+            "Repeat until date": [
+                "Herhalen tot datum"
+            ],
+            "Add New Season": [
+                "Nieuw seizoen toevoegen"
+            ],
+            "Edit Season": [
+                "Seizoen bewerken"
+            ],
+            "Apply": [
+                "Toepassen"
+            ],
+            "Today": [
+                "Vandaag"
+            ],
+            "This week": [
+                "Deze week"
+            ],
+            "This month": [
+                "Deze maand"
+            ],
+            "This quarter": [
+                "Dit kwartaal"
+            ],
+            "This year": [
+                "Dit jaar"
+            ],
+            "Book": [
+                "Reserveren"
+            ],
+            "x %d guest": [
+                "x %d gast",
+                "x %d gasten"
+            ],
+            "x %d time": [
+                "x %d keer",
+                "x %d keren"
+            ],
+            "Accommodation Type:": [
+                "Type accommodatie:"
+            ],
+            "Rate:": [
+                "Tarief:"
+            ],
+            "Services:": [
+                "Diensten:"
+            ],
+            "Guest:": [
+                "Gast:"
+            ],
+            "Total Paid": [
+                "Totaal betaald"
+            ],
+            "To Pay": [
+                "Te betalen"
+            ],
+            "Add Payment Manually": [
+                "Handmatige betaling toevoegen"
+            ],
+            "No bookings found.": [
+                "Geen boekingen gevonden."
+            ],
+            "Base price": [
+                "Basisprijs"
+            ],
+            "Save": [
+                "Opslaan"
+            ],
+            "Nothing found.": [
+                "Niets gevonden."
+            ],
+            "Season is a period used to set different property prices.": [
+                "Een seizoen is een periode waarvoor verschillende accommodatieprijzen worden ingesteld."
+            ],
+            "Block": [
+                "Blokkeren"
+            ],
+            "Daily price": [
+                "Prijs per nacht"
+            ],
+            "Select an action": [
+                "Selecteer een actie"
+            ],
+            "Daily": [
+                "Dagelijks"
+            ],
+            "Rule #%1$d": [
+                "Regel #%1$d"
+            ],
+            "Min. stay": [
+                "Min. verblijf"
+            ],
+            "Max. stay": [
+                "Max. verblijf"
+            ],
+            "Min. adv. res.": [
+                "Min. vooraf reserveren"
+            ],
+            "Max. adv. res.": [
+                "Max. vooraf reserveren"
+            ],
+            "Allow": [
+                "Toestaan"
+            ],
+            "Disallow": [
+                "Niet toestaan"
+            ],
+            "Max. advance reservation": [
+                "Max. termijn vooraf reserveren"
+            ],
+            "Min. advance reservation": [
+                "Min. termijn vooraf reserveren"
+            ],
+            "Reload": [
+                "Opnieuw laden"
+            ],
+            "Please select at least one accommodation type.": [
+                "Selecteer ten minste \u00e9\u00e9n accommodatietype."
+            ],
+            "It looks like you haven`t created any accommodation types yet.": [
+                "Het lijkt erop dat u nog geen accommodatietypen heeft aangemaakt."
+            ],
+            "Create your first accommodation type.": [
+                "Maak uw eerste accommodatietype aan."
+            ],
+            "Next 7 days": [
+                "Komende 7 dagen"
+            ],
+            "Next 14 days": [
+                "Komende 14 dagen"
+            ],
+            "Next 30 days": [
+                "Komende 30 dagen"
+            ],
+            "Previous": [
+                "Vorige"
+            ],
+            "Next": [
+                "Volgende"
+            ],
+            "Filter items\u2026": [
+                "Items filteren\u2026"
+            ],
+            "Compact Calendar": [
+                "Compacte kalender"
+            ],
+            "List": [
+                "Lijst"
+            ],
+            "<a>Upgrade to Premium<\/a> to enable this feature.": [
+                "<a>Upgrade naar Premium<\/a> om deze functie te gebruiken."
+            ],
+            "Booking #%1$d": [
+                "Boeking #%1$d"
+            ],
+            "Unable to load rate.": [
+                "Kan het tarief niet laden."
+            ],
+            "Retry": [
+                "Opnieuw proberen"
+            ],
+            "Loading\u2026": [
+                "Laden\u2026"
+            ],
+            "Total Price": [
+                "Totaalprijs"
+            ],
+            "You haven\u2019t created any seasons yet. Season is a period used to set different property prices.": [
+                "U heeft nog geen seizoenen aangemaakt. Een seizoen is een periode waarvoor verschillende accommodatieprijzen worden ingesteld."
+            ],
+            "Repeat annually": [
+                "Jaarlijks herhalen"
+            ],
+            "Repeat annually, until %1$s": [
+                "Jaarlijks herhalen, tot %1$s"
+            ],
+            "Priority": [
+                "Prioriteit"
+            ],
+            "First": [
+                "Eerste"
+            ],
+            "Last": [
+                "Laatste"
+            ],
+            "From\/Till": [
+                "Van\/tot"
+            ],
+            "Edit Block": [
+                "Blokkering bewerken"
+            ],
+            "Select\u2026": [
+                "Selecteer\u2026"
+            ],
+            "Update %1$s rate for %2$s": [
+                "Tarief %1$s bijwerken voor %2$s"
+            ],
+            "Edit Season Price": [
+                "Seizoensprijs bewerken"
+            ],
+            "Unable to load rates.": [
+                "Kan de tarieven niet laden."
+            ],
+            "Quick booking rules": [
+                "Snelle boekingsregels"
+            ],
+            "Check-in today": [
+                "Vandaag inchecken"
+            ],
+            "Check-out today": [
+                "Vandaag uitchecken"
+            ],
+            "Unable to load bookings.": [
+                "Kan de boekingen niet laden."
+            ],
+            "In-House": [
+                "Momenteel aanwezige gasten"
+            ]
+        }
+    }
+}
