@@ -89,7 +89,7 @@ function motyw_menu_domyslne( $args ) {
 		),
 	);
 
-	foreach ( array( 'cennik' => __( 'Cennik', 'motyw' ), 'kontakt' => __( 'Kontakt', 'motyw' ) ) as $slug => $tytul ) {
+	foreach ( array( 'noclegi' => __( 'Noclegi', 'motyw' ), 'cennik' => __( 'Cennik', 'motyw' ), 'kontakt' => __( 'Kontakt', 'motyw' ) ) as $slug => $tytul ) {
 		$strona = get_page_by_path( $slug );
 
 		if ( $strona && 'publish' === $strona->post_status ) {

@@ -25,9 +25,11 @@ function motyw_konfiguracja() {
 
 	motyw_utworz_menu( array(
 		$strona_glowna,
+		isset( $strony['noclegi'] ) ? $strony['noclegi'] : 0,
 		isset( $strony['cennik'] ) ? $strony['cennik'] : 0,
 		isset( $strony['kontakt'] ) ? $strony['kontakt'] : 0,
 	) );
+	motyw_dodaj_noclegi_do_menu();
 }
 
 /**
@@ -43,6 +45,37 @@ function motyw_sprawdz_strony() {
 	wp_get_theme()->delete_pattern_cache();
 
 	motyw_uzupelnij_strony();
+	motyw_dodaj_noclegi_do_menu();
+}
+
+/**
+ * Dodaje nową podstronę do już przypisanego menu bez zmieniania istniejących pozycji.
+ */
+function motyw_dodaj_noclegi_do_menu() {
+	if ( ! current_user_can( 'edit_theme_options' ) ) {
+		return;
+	}
+
+	$lokalizacje = (array) get_theme_mod( 'nav_menu_locations', array() );
+	$menu_id     = isset( $lokalizacje['primary'] ) ? (int) $lokalizacje['primary'] : 0;
+	$strona      = get_page_by_path( 'noclegi' );
+
+	if ( ! $menu_id || ! $strona || 'publish' !== $strona->post_status ) {
+		return;
+	}
+
+	foreach ( wp_get_nav_menu_items( $menu_id ) ?: array() as $pozycja ) {
+		if ( 'page' === $pozycja->object && (int) $pozycja->object_id === (int) $strona->ID ) {
+			return;
+		}
+	}
+
+	wp_update_nav_menu_item( $menu_id, 0, array(
+		'menu-item-object-id' => $strona->ID,
+		'menu-item-object'    => 'page',
+		'menu-item-type'      => 'post_type',
+		'menu-item-status'    => 'publish',
+	) );
 }
 
 /**

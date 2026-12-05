@@ -1,0 +1,30 @@
+.mphb_sc_search_results-wrapper .mphb-reservation-cart {
+	padding: 1.5rem;
+	margin: 1.5rem 0 2rem;
+	border: 1px solid #e5e5e5;
+	background: #fff;
+}
+.mphb_sc_search_results-wrapper .mphb-reservation-cart .mphb-reservation-details {
+	float: none;
+}
+.mphb_sc_search_results-wrapper .mphb-reservation-cart .mphb-confirm-reservation {
+	float: none;
+	margin-top: 1rem;
+}
+.mphb_sc_search_results-wrapper .mphb-reserve-room-section .mphb-confirm-reservation {
+	display: none !important;
+}
+.motyw-cart-summary-title { margin: 0 0 .75rem; }
+.motyw-cart-stay, .motyw-cart-guests { margin: .25rem 0; }
+.mphb_sc_search_results-wrapper .mphb-cart-message { display: none; }
+.motyw-cart-choice { margin: .75rem 0; font-weight: 600; }
+.mphb_sc_search_results-wrapper .mphb-room-type-images,
+.mphb_sc_search_results-wrapper .mphb-flexslider-gallery-wrapper {
+	max-width: 620px;
+}
+.mphb_sc_search_results-wrapper .mphb-room-type-images img {
+	max-width: 100%;
+	height: auto;
+}
+.mphb_sc_search_results-wrapper .mphb-gallery-main-slider a { cursor: zoom-in; }
+.mphb_sc_search_results-wrapper .mphb-rooms-added .mphb-book-button { margin-top: .5rem; }

@@ -15,6 +15,7 @@ require get_theme_file_path( 'inc/strony.php' );
 require get_theme_file_path( 'inc/bloki.php' );
 require get_theme_file_path( 'inc/konfiguracja.php' );
 require get_theme_file_path( 'inc/nawigacja.php' );
+require get_theme_file_path( 'inc/rezerwacja.php' );
 
 // -------------------------------------------------------------
 // 1. FUNKCJE MOTYWU I LOKALIZACJE MENU
@@ -86,6 +87,11 @@ add_action( 'after_setup_theme', function() {
 	) );
 } );
 
+// MotoPress może podmieniać szablon obiektu. Zachowujemy widok motywu niezależnie od trybu wtyczki.
+add_filter( 'single_template', function( $template ) {
+	return is_singular( 'mphb_room_type' ) ? get_theme_file_path( 'single-mphb_room_type.php' ) : $template;
+}, 20 );
+
 // -------------------------------------------------------------
 // 2. STYLE I SKRYPTY
 // -------------------------------------------------------------
@@ -94,6 +100,12 @@ add_action( 'wp_enqueue_scripts', function() {
 
 	wp_enqueue_style( 'motyw', get_theme_file_uri( 'assets/css/main.css' ), array(), $wersja );
 	wp_enqueue_style( 'motyw-strona', get_theme_file_uri( 'assets/css/strona.css' ), array( 'motyw' ), $wersja );
+	if ( is_page( 'noclegi' ) || is_singular( 'mphb_room_type' ) ) {
+		wp_enqueue_style( 'motyw-noclegi', get_theme_file_uri( 'assets/css/noclegi.css' ), array( 'motyw' ), filemtime( get_theme_file_path( 'assets/css/noclegi.css' ) ) );
+	}
+	if ( is_singular( 'mphb_room_type' ) ) {
+		wp_enqueue_script( 'motyw-galeria', get_theme_file_uri( 'assets/js/galeria.js' ), array(), filemtime( get_theme_file_path( 'assets/js/galeria.js' ) ), true );
+	}
 	wp_enqueue_script( 'motyw', get_theme_file_uri( 'assets/js/main.js' ), array(), $wersja, array(
 		'in_footer' => true,
 		'strategy'  => 'defer',

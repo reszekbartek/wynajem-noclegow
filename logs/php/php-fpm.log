@@ -13,3 +13,7 @@
 [01-Dec-2026 16:53:05] NOTICE: exiting, bye-bye!
 [03-Dec-2026 13:22:53] NOTICE: fpm is running, pid 3455
 [03-Dec-2026 13:22:53] NOTICE: ready to handle connections
+[03-Dec-2026 20:10:01] NOTICE: Terminating ...
+[03-Dec-2026 20:10:01] NOTICE: exiting, bye-bye!
+[05-Dec-2026 13:14:40] NOTICE: fpm is running, pid 32956
+[05-Dec-2026 13:14:40] NOTICE: ready to handle connections

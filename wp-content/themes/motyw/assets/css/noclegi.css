@@ -1,0 +1,52 @@
+.noclegi, .nocleg { padding: 2rem 0 5rem; }
+.noclegi__naglowek, .nocleg__naglowek { max-width: 760px; margin: 0 auto 2.75rem; text-align: center; }
+.noclegi__nadtytul { margin-bottom: .4rem; color: var(--kolor-akcent); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.noclegi__naglowek h1, .nocleg__naglowek h1 { margin: 0 0 .8rem; font-size: clamp(2rem, 4vw, 3rem); }
+.noclegi__naglowek .noclegi-wstep { margin: 0 auto; }
+.noclegi__naglowek .wp-block-buttons { justify-content: center; margin-top: 1.5rem; }
+.noclegi__siatka { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.noclegi__karta { display: block; color: inherit; text-decoration: none; }
+.noclegi__zdjecie { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: #e8eee8; color: var(--kolor-akcent-ciemny); }
+.noclegi__zdjecie img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+.noclegi__karta:hover img, .noclegi__karta:focus-visible img { transform: scale(1.035); }
+.noclegi__nazwa { display: block; min-height: 3.25rem; padding: .9rem 1rem; background: var(--kolor-akcent-ciemny); color: #fff; font-size: .9rem; font-weight: 700; text-align: center; }
+.noclegi__karta:focus-visible { outline: 3px solid var(--kolor-rezerwacja); outline-offset: 3px; }
+.nocleg__powrot { margin-bottom: 2rem; }
+.nocleg__tekst { max-width: 760px; margin: 0 auto; line-height: 1.7; text-align: center; }
+.nocleg__wyposazenie { max-width: 760px; margin: 2rem auto 0; padding: 1.5rem 2rem; background: var(--kolor-akcent-ciemny); color: #fff; }
+.nocleg__wyposazenie h2 { margin: 0 0 1rem; color: #fff; }
+.nocleg__wyposazenie ul { margin: 0; padding-left: 1.3rem; columns: 2; }
+.nocleg__wyposazenie li { margin-bottom: .5rem; }
+.nocleg__galeria { margin-top: 4rem; }
+.nocleg__galeria h2 { text-align: center; }
+.nocleg__zdjecia { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.nocleg__zdjecia img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.nocleg__zdjecia a:focus-visible { outline: 3px solid var(--kolor-rezerwacja); outline-offset: 3px; }
+.nocleg__lightbox { width: min(96vw, 1300px); max-width: none; max-height: 96vh; padding: 3rem 1rem 1rem; border: 0; background: #172019; color: #fff; }
+.nocleg__lightbox::backdrop { background: rgb(0 0 0 / 88%); }
+.nocleg__lightbox[open] { display: flex; align-items: center; gap: .75rem; }
+.nocleg__lightbox figure { min-width: 0; flex: 1; margin: 0; text-align: center; }
+.nocleg__lightbox figure img { display: block; max-width: 100%; max-height: calc(96vh - 7rem); margin: auto; object-fit: contain; }
+.nocleg__lightbox figcaption { margin-top: .5rem; }
+.nocleg__lightbox button { flex: none; border: 0; border-radius: .25rem; background: rgb(255 255 255 / 15%); color: #fff; cursor: pointer; }
+.nocleg__lightbox button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.nocleg__lightbox-strzalka { width: 3rem; height: 3rem; font-size: 2.5rem; line-height: 1; }
+.nocleg__lightbox-zamknij { position: absolute; top: .5rem; right: .75rem; width: 2.5rem; height: 2.5rem; font-size: 2rem; line-height: 1; }
+.nocleg__akcja { margin-top: 3rem; text-align: center; }
+.nocleg__rezerwacja { max-width: 760px; margin: 4rem auto 0; padding: 2rem; background: #fff; }
+.nocleg__rezerwacja h2 { margin-top: 0; }
+.nocleg__rezerwacja .mphb-booking-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1.5rem; }
+.nocleg__rezerwacja .mphb-booking-form > p { margin: 0; }
+.nocleg__rezerwacja .mphb-booking-form input[type="text"],
+.nocleg__rezerwacja .mphb-booking-form select { width: 100%; max-width: 100%; }
+.nocleg__rezerwacja .mphb-booking-form .mphb-reserve-btn-wrapper,
+.nocleg__rezerwacja .mphb-booking-form .mphb-required-fields-tip { grid-column: 1 / -1; }
+@media (max-width: 800px) {
+	.noclegi__siatka, .nocleg__zdjecia { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+	.noclegi__siatka, .nocleg__zdjecia { grid-template-columns: 1fr; }
+	.nocleg__wyposazenie ul { columns: 1; }
+	.nocleg__rezerwacja { padding: 1.25rem; }
+	.nocleg__rezerwacja .mphb-booking-form { grid-template-columns: 1fr; }
+}

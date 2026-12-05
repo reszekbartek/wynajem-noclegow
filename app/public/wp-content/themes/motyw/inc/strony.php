@@ -23,6 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 function motyw_lista_stron() {
 	$strony = array(
 		'strona-glowna' => __( 'Strona główna', 'motyw' ),
+		'noclegi'       => __( 'Noclegi', 'motyw' ),
 		'cennik'        => __( 'Cennik', 'motyw' ),
 		'kontakt'       => __( 'Kontakt', 'motyw' ),
 	);
